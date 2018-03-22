@@ -43,3 +43,13 @@ Pre-Requisite: Basic understanding of hadoop, Java Progamming
    |4.   |DataFrame Aggregations
    |5.   |DataFrame Joins
    |6.   |Assignments
+   |Day 5|
+   |1.   |Introduction to Spark Sql
+   |2.   |Spark SQL joins
+   |3.   |Using Strongly typed Dataset
+   |4.   |Assignments
+   |Day 6|
+   |1.   |How to submit a spark job
+   |2.   |Spark Deployment modes
+   |3.   |Read and write a data on Microsoft azure storage blob
+   |4.   |Running a spark program on hdinsight spark cluster
