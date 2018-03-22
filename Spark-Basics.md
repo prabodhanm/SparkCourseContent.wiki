@@ -2,7 +2,7 @@
 
 
 
-|What I am gaining...                   |                       |
+|What I am gaining with this course    |                       |
 |--------------------------------------|-----------------------|
 |* Learn about the similarities and    |                       |
    differences between spark and hadoop|                       |
