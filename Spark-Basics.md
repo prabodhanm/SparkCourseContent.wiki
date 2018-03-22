@@ -4,8 +4,9 @@
 
 |What I am gaining with this course    |                       |
 |--------------------------------------|-----------------------|
-|* Learn about the similarities and    |                       |
-   differences between spark and hadoop|                       |
+|Learn about the similarities and<br />differences between spark and hadoop    |  Explore the challenges Spark tries to address,<br /> you will give you a good idea about the need for spark.                     |
+|Learn “How Spark is faster than Hadoop?”, <br />you will understand the reasons behind<br /> Spark’s performance and efficiency.|
+  
 
 
 ## Course Curriculum
@@ -14,13 +15,13 @@
 
    |Day 1||
    |-----|-----|
-   |**Sr No  |**Topic**
+   |Sr No  |**Topic**
    |1.   |Introduction to Spark
    |2.   |Why Spark?
    |3.   |Difference between Spark and MapReduce
    |4.   |Pre-requisites for Spark and Spark Installation
    |5.   |Setup Spark with Eclipse
-   |Day 2|
+   |Day 2||
    |1.   |RDD Basics
    |2.   |Creating RDDs
    |3.   |Map, flatMap and Filter Transformation with RDDs
