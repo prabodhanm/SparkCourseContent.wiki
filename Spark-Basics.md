@@ -1,6 +1,3 @@
-## Course Curriculum
-
-### Day 1
 
 |What will I learn?                    |                       |
 |--------------------------------------|-----------------------|
@@ -8,3 +5,6 @@
    differences between spark and hadoop|                       |
 
 
+## Course Curriculum
+
+### Day 1
