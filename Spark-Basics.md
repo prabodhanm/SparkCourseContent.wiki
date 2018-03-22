@@ -2,7 +2,7 @@
 
 
 
-|What will I learn?                    |                       |
+|What i am gaining...                   |                       |
 |--------------------------------------|-----------------------|
 |* Learn about the similarities and    |                       |
    differences between spark and hadoop|                       |
