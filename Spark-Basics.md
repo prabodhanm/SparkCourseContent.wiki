@@ -13,7 +13,7 @@
 Duration : 5 days<br />
 Pre-Requisite: Basic understanding of hadoop, Java Progamming
 
-   |Day 1||
+   ||Day 1|
    |-----|-----|
    |Sr No  |**Topic**
    |1.   |Introduction to Spark
@@ -21,14 +21,14 @@ Pre-Requisite: Basic understanding of hadoop, Java Progamming
    |3.   |Difference between Spark and MapReduce
    |4.   |Pre-requisites for Spark and Spark Installation
    |5.   |Setup Spark with Eclipse
-   |Day 2||
+   ||Day 2|
    |1.   |RDD Basics
    |2.   |Creating RDDs
    |3.   |Map, flatMap and Filter Transformation with RDDs
    |4.   |Difference between Map and flatMap
    |5.   |Actions in Spark RDD
    |6.   |Assignments
-   |Day 3|
+   ||Day 3
    |1.   |Spark Architecture and Components
    |2.   |Introduction to Pair RDDs
    |3.   |Map and filter operations on Pair RDDs
@@ -36,19 +36,19 @@ Pre-Requisite: Basic understanding of hadoop, Java Progamming
    |5.   |Difference between ReduceByKey and GroupByKey
    |6.   |RDD Joins<br /> A) Inner join<br /> B) Left-Outer Join<br /> C) Right-Outer Join
    |7.   |Assignments
-   |Day 4|
+   ||Day 4
    |1.   |Introduction to DataFrames
    |2.   |Difference between RDD and DataFrame
    |3.   |Use of case class and StructType to apply the schema to DF
    |4.   |DataFrame Aggregations
    |5.   |DataFrame Joins
    |6.   |Assignments
-   |Day 5|
+   ||Day 5
    |1.   |Introduction to Spark Sql
    |2.   |Spark SQL joins
    |3.   |Using Strongly typed Dataset
    |4.   |Assignments
-   |Day 6|
+   ||Day 6
    |1.   |How to submit a spark job
    |2.   |Spark Deployment modes
    |3.   |Read and write a data on Microsoft azure storage blob
