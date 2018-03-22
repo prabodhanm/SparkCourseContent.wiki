@@ -36,3 +36,10 @@ Pre-Requisite: Basic understanding of hadoop, Java Progamming
    |5.   |Difference between ReduceByKey and GroupByKey
    |6.   |RDD Joins A) Inner join B) Left-Outer Join C) Right-Outer Join
    |7.   |Assignments
+   |Day 4|
+   |1.   |Introduction to DataFrames
+   |2.   |Difference between RDD and DataFrame
+   |3.   |Use of case class and StructType to apply the schema to DF
+   |4.   |DataFrame Aggregations
+   |5.   |DataFrame Joins
+   |6.   |Assignments
