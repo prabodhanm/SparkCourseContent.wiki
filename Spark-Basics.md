@@ -2,7 +2,9 @@
 
 ### Day 1
 
-|What you will learn|                       |
-|-------------------|-----------------------|
+|What will I learn?                    |                       |
+|--------------------------------------|-----------------------|
+|* Learn about the similarities and 
+|  differences between spark and hadoop|
 
 
