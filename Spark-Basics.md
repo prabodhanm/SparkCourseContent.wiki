@@ -4,14 +4,14 @@
 
 |What I am gaining with this course    |                       |
 |--------------------------------------|-----------------------|
-|Learn about the similarities and<br />differences between spark and hadoop    |  Explore the challenges Spark tries to address,<br /> you will give you a good idea about the need for spark.                     |
-|Learn “How Spark is faster than Hadoop?”, <br />you will understand the reasons behind<br /> Spark’s performance and efficiency.|
-  
-
+|* Learn about the similarities and<br />differences between spark and hadoop    |  * Explore the challenges Spark tries to address,<br /> you will give you a good idea about the need for spark.                     |
+|* Learn “How Spark is faster than Hadoop?”, <br />you will understand the reasons behind<br /> Spark’s performance and efficiency.|Before we talk about what is RDD,<br />we explain in detail what is the need for something like RDD.|
+|You will get a strong foundantion in understanding RDDs in depth<br /> and then we take a step further to point out and clarify<br /> some of the common misconceptions about RDD among new Spark learners.|We will walk you through step by step<br /> how the program we write gets translated in to<br /> actual execution behind the scenes in a Spark cluster.
 
 ## Course Curriculum
 
-### Duration : 5 days
+Duration : 5 days<br />
+Pre-Requisite: Basic understanding of hadoop, Java Progamming
 
    |Day 1||
    |-----|-----|
