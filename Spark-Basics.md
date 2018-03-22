@@ -32,7 +32,7 @@ Pre-Requisite: Basic understanding of hadoop, Java Progamming
    |1.   |Spark Architecture and Components
    |2.   |Introduction to Pair RDDs
    |3.   |Map and filter operations on Pair RDDs
-   |4.   |Aggregations in Spark<br /> A) ReduceByKey<br /> B) GroupByKey<br /> C) SortByKey
+   |4.   |Aggregations in Spark<br />  A) ReduceByKey<br />  B) GroupByKey<br />  C) SortByKey
    |5.   |Difference between ReduceByKey and GroupByKey
    |6.   |RDD Joins<br /> A) Inner join<br /> B) Left-Outer Join<br /> C) Right-Outer Join
    |7.   |Assignments
