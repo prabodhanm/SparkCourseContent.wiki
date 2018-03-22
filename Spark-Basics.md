@@ -2,6 +2,7 @@
 
 ### Day 1
 
-|What you will learn||
+|What you will learn|                       |
+|-------------------|-----------------------|
 
 
