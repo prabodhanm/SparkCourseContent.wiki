@@ -1,4 +1,4 @@
-## Course Content
+## Course Curriculum
 
 ### Day 1
 
