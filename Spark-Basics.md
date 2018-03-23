@@ -10,8 +10,11 @@
 
 ## Course Curriculum
 
-Duration : 5 days<br />
+```
+Duration     : 5 days 
 Pre-Requisite: Basic understanding of hadoop, Java Progamming
+Level        : Beginner
+```
 
    ||Day 1|
    |-----|-----|
