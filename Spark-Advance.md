@@ -1,4 +1,5 @@
 ### Description
+This course is designed as a leap towards more advanced topics. It will enable you to handle Spark RDD, Dataframe with more efficiently by working with Spark SQL in more details. Also the course talks about the integration with NOSQL database, Spark streaming, Spark GraphX. 
 
 |What I am going to gain|
 |------------------------|
