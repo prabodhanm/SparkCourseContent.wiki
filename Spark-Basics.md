@@ -14,7 +14,7 @@ This course is designed with the focus on Spark Introduction, its comparison wit
 ## Course Curriculum
 
 ```
-Duration     : 5 days 
+Duration     : 6 days 
 Pre-Requisite: Basic understanding of hadoop, Java Progamming
 Level        : Beginner
 ```
