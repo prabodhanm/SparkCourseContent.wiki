@@ -27,7 +27,7 @@ Level        : Beginner
    |3.   |Difference between Spark and MapReduce
    |4.   |Pre-requisites for Spark and Spark Installation
    |5.   |Setup Spark with Eclipse
-   ||Day 2|
+   ||### Day 2|
    |1.   |RDD Basics
    |2.   |Creating RDDs
    |3.   |Map, flatMap and Filter Transformation with RDDs
