@@ -17,31 +17,31 @@ Level        : Advance
 
    ||Day 1|
    |-----|-----|
-   |Sr No  |**Topic**
+   |**Sr No**  |**Topic**
    |1.   |Spark Broadcast variables
    |2.   |Spark accumulators
    |3.   |Introduction to Apache Spark SQL
    |4.   |The SQL context
    |5.   |Importing and saving data
-   ||Day 2|
+   ||<p align="center"> **Day 2** </p>|
    |1.   |Processing the Text files, JSON and Parquet Files
    |2.   |DataFrames
    |3.   |JDBC/ODBC Server
    |4.   |user-defined functions
    |5.   |Using Hive
-   ||Day 3
+   ||<p align="center"> **Day 3** </p>
    |1.   |Introduction to Spark Integration
    |2.   |Integration with MongoDB
-   ||Day 4
+   ||<p align="center"> **Day 4** </p>
    |1.   |Introduction of Spark Streaming
    |2.   |Architecture of Spark Streaming
    |3.   |Discretized streams RDD
    |4.   |Processing Distributed Log Files in Real Time
-   ||Day 5
+   ||<p align="center"> **Day 5** </p>
    |1.   |Applying Transformations and Actions on Streaming Data
    |2.   |Integration with Kafka
    |3.   |Monitoring streaming jobs
-   ||Day 6
+   ||<p align="center"> **Day 6** </p>
    |1.   | Assignment
 
 
