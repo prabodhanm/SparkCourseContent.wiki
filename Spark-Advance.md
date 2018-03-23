@@ -1,8 +1,18 @@
+### Description
+
+|What I am going to gain|
+|------------------------|
+|Build on Spark fundamentals to gain a deeper understanding of Spark internals
+|Learn the operational tweaks to generate the maximum performance from Spark
+|Discover how to use Spark Streaming and GraphX for machine learning
+
 ## Course Curriculum
 
-Duration     : 5 days<br />
+```
+Duration     : 6 days<br />
 Pre-Requisite: Spark Basic course<br />
 Level        : Advance
+```
 
    ||Day 1|
    |-----|-----|
