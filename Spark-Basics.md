@@ -1,5 +1,8 @@
 ### Description:
 
+This course is designed with the focus on Spark Introduction, its comparison with the hadoop map reduce. Understanding Spark features like RDD, Dataframe etc. Understand their details via examples. Introduction to few advance topics like Spark SQL, Spark Streaming etc.
+
+***
 
 
 |What I am gaining with this course    |                       |
