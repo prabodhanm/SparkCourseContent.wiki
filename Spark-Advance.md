@@ -9,8 +9,8 @@
 ## Course Curriculum
 
 ```
-Duration     : 6 days<br />
-Pre-Requisite: Spark Basic course<br />
+Duration     : 6 days
+Pre-Requisite: Spark Basic course
 Level        : Advance
 ```
 
