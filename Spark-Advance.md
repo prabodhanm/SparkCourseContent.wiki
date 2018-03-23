@@ -1,7 +1,8 @@
-## Course Content
+## Course Curriculum
 
-Duration : 5 days<br />
-Pre-Requisite: Spark Basic course
+Duration     : 5 days<br />
+Pre-Requisite: Spark Basic course<br />
+Level        : Advance
 
    ||Day 1|
    |-----|-----|
@@ -21,12 +22,16 @@ Pre-Requisite: Spark Basic course
    |1.   |Introduction to Spark Integration
    |2.   |Integration with MongoDB
    ||Day 4
-   |1.   |Introduction to Spark Sql
-   |2.   |Spark SQL joins
-   |3.   |Using Strongly typed Dataset
-   |4.   |Assignments
+   |1.   |Introduction of Spark Streaming
+   |2.   |Architecture of Spark Streaming
+   |3.   |Discretized streams RDD
+   |4.   |Processing Distributed Log Files in Real Time
+   ||Day 5
+   |1.   |Applying Transformations and Actions on Streaming Data
+   |2.   |Integration with Kafka
+   |3.   |Monitoring streaming jobs
    ||Day 6
-   |1.   |How to submit a spark job
-   |2.   |Spark Deployment modes
-   |3.   |Read and write a data on Microsoft azure storage blob
-   |4.   |Running a spark program on hdinsight spark cluster
+   |1.   | Assignment
+
+
+
