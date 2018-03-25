@@ -44,6 +44,19 @@ Level        : Advance
    |3.   |Monitoring streaming jobs
    ||<p align="center"> **Day 6** </p>
    |1.   | Assignment
+   ||<p align="center"> **Day 7** </p>
+   |1.   |Introduction to Spark GraphX
+   |2.   |Graph Operators Overview, Information about a Graph
+   |3.   |Transform Graph Items
+   |4.   |Modify Graph Structure
+   ||<p align="center"> **Day 8** </p>
+   |1.   |Graph Neighborhood Aggregations
+   |2.   |Graph Algorithms
+   |3.   |Pregel- Graph Parallel Computation
+   |4.   |Optimized Graph Representation
+   |5.   |Exercises
+
+
 
 
 
