@@ -5,6 +5,7 @@ This course is designed as a leap towards more advanced topics. It will enable y
 |------------------------|
 |Build on Spark fundamentals to gain a deeper understanding of Spark internals
 |Learn the operational tweaks to generate the maximum performance from Spark
+|Learn how to integrate Spark with NOSQL.
 |Discover how to use Spark Streaming and GraphX for machine learning
 
 ## Course Curriculum
