@@ -9,7 +9,8 @@ This course is designed with the focus on Spark Introduction, its comparison wit
 |--------------------------------------|-----------------------|
 | Learn about the similarities and differences between spark and hadoop    |   Explore the challenges Spark tries to address,you will get a good idea about the need for spark.                     |
 | Learn “How Spark is faster than Hadoop?”, you will understand the reasons behind Spark’s performance and efficiency.|Before we talk about what is RDD, we explain in detail what is the need for something like RDD.|
-|You will get a strong foundantion in understanding RDDs in depth and then we take a step further to point out and clarify some of the common misconceptions about RDD among new Spark learners.|We will walk you through step by step how the program we write gets translated in to actual execution behind the scenes in a Spark cluster.
+|You will get a strong foundantion in understanding RDDs in depth and then we take a step further to point out and clarify some of the common misconceptions about RDD among new Spark learners.|We will walk you through step by step how the program we write gets translated in to actual execution behind the scenes in a Spark cluster.|
+|You will get good understanding about the Dataframes. Difference between RDD and dataframes.| You will be aquainted with the advanced topics like Spark SQL, Spark streaming, Spark GraphX.
 
 ## Course Curriculum
 
