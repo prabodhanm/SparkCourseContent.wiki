@@ -11,7 +11,7 @@ This course is designed as a leap towards more advanced topics. It will enable y
 ## Course Curriculum
 
 ```
-Duration     : 6 days
+Duration     : 8 days
 Pre-Requisite: Completion of Spark Basic course
 Level        : Advance
 ```
