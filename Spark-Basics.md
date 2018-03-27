@@ -21,11 +21,17 @@ Level        : Beginner
 ```
    |Day|Agenda|Topic|Duration
    |---|------|-----|--------
-   |Day 1|    |Introduction to Spark| 120 mins
+   |Day 1|Spark Fundamentals|Introduction to Spark| 120 mins
    |||Why Spark?|
    |||Difference between Spark and MapReduce|
    |||Pre-requisites for Spark and Spark Installation|
    |||Setup Spark with Eclipse|
+   |Day 2|RDD Basics|RDD Basics| 120 mins
+   |||Creating RDDs|
+   |||Map, flatMap and Filter Transformation with RDDs|
+   |||Difference between Map and flatMap|
+   |||Actions in Spark RDD|
+   |||Assignments|
 
 
 
