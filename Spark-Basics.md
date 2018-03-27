@@ -19,6 +19,15 @@ Duration     : 6 days
 Pre-Requisite: Basic understanding of hadoop, Java Progamming
 Level        : Beginner
 ```
+   |Day|Agenda|Topic|Duration
+   |---|------|-----|--------
+   |Day 1|    |Introduction to Spark| 120 mins
+   |||Why Spark?|
+   |||Difference between Spark and MapReduce|
+   |||Pre-requisites for Spark and Spark Installation|
+   |||Setup Spark with Eclipse|
+
+
 
    ||Day 1|
    |-----|-----|
