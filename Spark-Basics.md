@@ -32,39 +32,21 @@ Level        : Beginner
    |||Difference between Map and flatMap|
    |||Actions in Spark RDD|
    |||Assignments|
+   |Day 3|Pair RDDs |Spark Architecture and Components| 120 mins
+   |||Introduction to Pair RDDs|
+   |||Map and filter operations on Pair RDDs|
+   |||Aggregations in Spark<br />  A) ReduceByKey<br />  B) GroupByKey<br />  C) SortByKey|
+   |||Difference between ReduceByKey and GroupByKey|
+   |||RDD Joins<br /> A) Inner join<br /> B) Left-Outer Join<br /> C) Right-Outer Join|
+   |||Assignments|
+   |Day 4|Understanding Dataframes |Introduction to DataFrames| 120 mins
+   |||Difference between RDD and DataFrame|
+   |||Use of case class and StructType to apply the schema to DF|
+   |||DataFrame Aggregations|
+   |||Difference between ReduceByKey and GroupByKey|
+   |||DataFrame Joins|
+   |||Assignments|
 
-
-
-   ||Day 1|
-   |-----|-----|
-   |**Sr No**  |**Topic**
-   |1.   |Introduction to Spark
-   |2.   |Why Spark?
-   |3.   |Difference between Spark and MapReduce
-   |4.   |Pre-requisites for Spark and Spark Installation
-   |5.   |Setup Spark with Eclipse
-   || <p align="center"> **Day 2** </p>|
-   |1.   |RDD Basics
-   |2.   |Creating RDDs
-   |3.   |Map, flatMap and Filter Transformation with RDDs
-   |4.   |Difference between Map and flatMap
-   |5.   |Actions in Spark RDD
-   |6.   |Assignments
-   ||<p align="center"> **Day 3** </p>|
-   |1.   |Spark Architecture and Components
-   |2.   |Introduction to Pair RDDs
-   |3.   |Map and filter operations on Pair RDDs
-   |4.   |Aggregations in Spark<br />  A) ReduceByKey<br />  B) GroupByKey<br />  C) SortByKey
-   |5.   |Difference between ReduceByKey and GroupByKey
-   |6.   |RDD Joins<br /> A) Inner join<br /> B) Left-Outer Join<br /> C) Right-Outer Join
-   |7.   |Assignments
-   ||<p align="center"> **Day 4** </p>
-   |1.   |Introduction to DataFrames
-   |2.   |Difference between RDD and DataFrame
-   |3.   |Use of case class and StructType to apply the schema to DF
-   |4.   |DataFrame Aggregations
-   |5.   |DataFrame Joins
-   |6.   |Assignments
    ||<p align="center"> **Day 5** </p>
    |1.   |Introduction to Spark Sql
    |2.   |Spark SQL joins
