@@ -46,14 +46,11 @@ Level        : Beginner
    |||Difference between ReduceByKey and GroupByKey|
    |||DataFrame Joins|
    |||Assignments|
-
-   ||<p align="center"> **Day 5** </p>
-   |1.   |Introduction to Spark Sql
-   |2.   |Spark SQL joins
-   |3.   |Using Strongly typed Dataset
-   |4.   |Assignments
-   ||<p align="center"> **Day 6** </p>
-   |1.   |How to submit a spark job
-   |2.   |Spark Deployment modes
-   |3.   |Read and write a data on Microsoft azure storage blob
-   |4.   |Running a spark program on hdinsight spark cluster
+   |Day 5|Spark SQL |Introduction to Spark Sql| 120 mins
+   |||Spark SQL joins|
+   |||Using Strongly typed Dataset|
+   |||Assignments|
+   |Day 6|Deployment|How to submit a spark job| 120 mins
+   |||Spark Deployment modes|
+   |||Read and write a data on Microsoft azure storage blob|
+   |||Running a spark program on hdinsight spark cluster|
