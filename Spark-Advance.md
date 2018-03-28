@@ -16,14 +16,43 @@ Pre-Requisite: Completion of Spark Basic course
 Level        : Advance
 ```
 
-   ||Day 1|
-   |-----|-----|
-   |**Sr No**  |**Topic**
-   |1.   |Spark Broadcast variables
-   |2.   |Spark accumulators
-   |3.   |Introduction to Apache Spark SQL
-   |4.   |The SQL context
-   |5.   |Importing and saving data
+   |Day|Agenda|Topic|Duration
+   |---|------|-----|--------
+   |Day 1|Spark SQL|Spark Broadcast variables| 120 mins
+   |||Spark accumulators|
+   |||Introduction to Apache Spark SQL|
+   |||The SQL context|
+   |||Importing and saving data|
+   |Day 2|Spark SQL|Processing the Text files, JSON and Parquet Files| 120 mins
+   |||DataFrames|
+   |||JDBC/ODBC Server|
+   |||user-defined functions|
+   |||Using Hive|
+   |Day 3|Pair RDDs |Spark Architecture and Components| 120 mins
+   |||Introduction to Pair RDDs|
+   |||Map and filter operations on Pair RDDs|
+   |||Aggregations in Spark<br />  A) ReduceByKey<br />  B) GroupByKey<br />  C) SortByKey|
+   |||Difference between ReduceByKey and GroupByKey|
+   |||RDD Joins<br /> A) Inner join<br /> B) Left-Outer Join<br /> C) Right-Outer Join|
+   |||Assignments|
+   |Day 4|Understanding Dataframes |Introduction to DataFrames| 120 mins
+   |||Difference between RDD and DataFrame|
+   |||Use of case class and StructType to apply the schema to DF|
+   |||DataFrame Aggregations|
+   |||Difference between ReduceByKey and GroupByKey|
+   |||DataFrame Joins|
+   |||Assignments|
+   |Day 5|Spark SQL |Introduction to Spark Sql| 120 mins
+   |||Spark SQL joins|
+   |||Using Strongly typed Dataset|
+   |||Assignments|
+   |Day 6|Deployment|How to submit a spark job| 120 mins
+   |||Spark Deployment modes|
+   |||Read and write a data on Microsoft azure storage blob|
+   |||Running a spark program on hdinsight spark cluster|
+
+
+
    ||<p align="center"> **Day 2** </p>|
    |1.   |Processing the Text files, JSON and Parquet Files
    |2.   |DataFrames
