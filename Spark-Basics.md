@@ -1,6 +1,6 @@
 ### Description:
 
-This course is designed with the focus on Spark Introduction, its comparison with the hadoop map reduce. Understanding Spark features like RDD, Dataframe etc. Understand their details via examples. Understanding spark runtime architecture, deploying spark job on cluster. Introduction to few advance topics like Spark SQL, Spark Streaming etc. Course will give you everything that you need to develop spark applications using scala. At the end of this course, you will gain in-depth knowledge about Apache Spark and general big data analysis and manipulations skills to help your company to adapt Apache Spark for building big data processing pipeline and data analytics applications.
+This course is designed with the focus on Spark Introduction, its comparison with the hadoop map reduce. Understanding Spark features like RDD, Dataframe etc. Understand their details via examples. Understanding spark runtime architecture, deploying spark job on cluster. Introduction to few advance topics like Spark SQL, Spark Streaming etc. Course will give you everything that you need to develop spark applications using scala. At the end of this course, you will gain in-depth knowledge about Apache Spark and general big data analysis and manipulations skills to help your company to adapt Apache Spark for building big data processing pipeline and data analytics applications.<br />
 This course covers 10+ hands-on big data examples. You will learn valuable knowledge about how to frame data analysis problems as Spark problems. 
 
 
