@@ -43,7 +43,7 @@ Level        : Beginner
    |||Assignments|
    |Day 4|Understanding Dataframes |Introduction to DataFrames| 120 mins
    |||Difference between RDD and DataFrame|
-   |||Use of case class and StructType to apply the schema to DF|
+   |||Use of case class and StructType|
    |||DataFrame Aggregations|
    |||DataFrame Joins|
    |||Assignments|
