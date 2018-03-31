@@ -45,7 +45,6 @@ Level        : Beginner
    |||Difference between RDD and DataFrame|
    |||Use of case class and StructType to apply the schema to DF|
    |||DataFrame Aggregations|
-   |||Difference between ReduceByKey and GroupByKey|
    |||DataFrame Joins|
    |||Assignments|
    |Day 5|Spark SQL |Introduction to Spark Sql| 120 mins
