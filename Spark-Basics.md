@@ -48,6 +48,9 @@ Level        : Beginner
    |||DataFrame Joins|
    |||Assignments|
    |Day 5|Spark SQL |Introduction to Spark Sql| 120 mins
+   |||Architecture|
+   |||Advantages|
+   |||Spark SQL Features|
    |||Spark SQL joins|
    |||Using Strongly typed Dataset|
    |||Assignments|
