@@ -18,7 +18,11 @@ This course covers 10+ hands-on big data examples. You will learn valuable knowl
 
 ```
 Duration     : 6 days 
+Description  : Spark Basics
+Objective    : Basic understanding of Spark
 Pre-Requisite: Basic understanding of hadoop, Java Progamming
+Training     : WebEx 
+Methodology
 Level        : Beginner
 ```
 
