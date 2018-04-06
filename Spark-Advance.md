@@ -8,7 +8,7 @@ This course is designed as a leap towards more advanced topics. It will enable y
 |Learn how to integrate Spark with NOSQL.
 |Discover how to use Spark Streaming and GraphX for machine learning
 
-## Course Description
+## Course Details
 ```
 Duration     : 8 days 
 Description  : Advance Spark
