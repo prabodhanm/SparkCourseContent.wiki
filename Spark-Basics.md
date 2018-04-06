@@ -14,13 +14,16 @@ This course covers 10+ hands-on big data examples. You will learn valuable knowl
 |You will get a strong foundantion in understanding RDDs in depth and then we take a step further to point out and clarify some of the common misconceptions about RDD among new Spark learners.|We will walk you through step by step how the program we write gets translated in to actual execution behind the scenes in a Spark cluster.|
 |You will get good understanding about the Dataframes. Difference between RDD and dataframes.| You will be aquainted with the advanced topics like Spark SQL, Spark streaming, Spark GraphX.
 
-## Course Curriculum
+## Course Details
 
 ```
 Duration     : 6 days 
 Pre-Requisite: Basic understanding of hadoop, Java Progamming
 Level        : Beginner
 ```
+
+## Course Content
+
    |Day|Agenda|Topic|Duration
    |---|------|-----|--------
    |Day 1|Spark Fundamentals|Introduction to Spark| 120 mins
