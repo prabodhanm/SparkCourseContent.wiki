@@ -21,40 +21,40 @@ Level        : Advance
 
 ## Course Content
 
-   |Day|Agenda|Topic|Duration
-   |---|------|-----|--------
-   |Day 1|Spark SQL|Spark Broadcast variables| 120 mins
-   |||Spark accumulators|
-   |||Introduction to Apache Spark SQL|
-   |||The SQL context|
-   |||Importing and saving data|
-   |Day 2|Spark SQL|Processing the Text files, JSON and Parquet Files| 120 mins
-   |||DataFrames|
-   |||JDBC/ODBC Server|
-   |||user-defined functions|
-   |||Using Hive|
-   |Day 3|Spark Integration |Introduction to Spark Integration| 120 mins
-   |||Integration with NOSQL like MongoDB
-   |Day 4|Spark Streaming |Introduction of Spark Streaming| 120 mins
-   |||Architecture of Spark Streaming|
-   |||Discretized streams RDD|
-   |||Processing Distributed Log Files in Real Time|
-   |Day 5|Spark Streaming|Applying Transformations and Actions on Streaming Data| 120 mins
-   |||Integration with Kafka|
-   |||Monitoring streaming jobs|
-   |Day 6|Assignments|Discuss Assignments| 120 mins
-   |||Spark Deployment modes|
-   |||Read and write a data on Microsoft azure storage blob|
-   |||Running a spark program on hdinsight spark cluster|
-   |Day 7|Spark GraphX|Introduction to Spark GraphX| 120 mins
-   |||Graph Operators Overview, Information about a Graph|
-   |||Transform Graph Items|
-   |||Modify Graph Structure|
-   |Day 8|Spark GraphX|Graph Neighborhood Aggregations| 120 mins
-   |||Graph Algorithms|
-   |||Pregel- Graph Parallel Computation|
-   |||Optimized Graph Representation|
-   |||Exercises|
+   |Day||Agenda|Topic|Duration
+   |---|---|------|-----|--------
+   |Day 1|![Spark SQL](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20SQL.gif)|Spark SQL|Spark Broadcast variables| 120 mins
+   ||||Spark accumulators|
+   ||||Introduction to Apache Spark SQL|
+   ||||The SQL context|
+   ||||Importing and saving data|
+   |Day 2|![Spark SQL](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20SQL.gif)|Spark SQL|Processing the Text files, JSON and Parquet Files| 120 mins
+   ||||DataFrames|
+   ||||JDBC/ODBC Server|
+   ||||user-defined functions|
+   ||||Using Hive|
+   |Day 3|![Spark Integration](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20Mongo.gif)|Spark Integration |Introduction to Spark Integration| 120 mins
+   ||||Integration with NOSQL like MongoDB
+   |Day 4||Spark Streaming |Introduction of Spark Streaming| 120 mins
+   ||||Architecture of Spark Streaming|
+   ||||Discretized streams RDD|
+   ||||Processing Distributed Log Files in Real Time|
+   |Day 5|![Spark Streaming](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20Streaming.gif)|Spark Streaming|Applying Transformations and Actions on Streaming Data| 120 mins
+   ||||Integration with Kafka|
+   ||||Monitoring streaming jobs|
+   |Day 6||Assignments|Discuss Assignments| 120 mins
+   ||||Spark Deployment modes|
+   ||||Read and write a data on Microsoft azure storage blob|
+   ||||Running a spark program on hdinsight spark cluster|
+   |Day 7|![Spark GraphX](https://github.com/prabodhanm/Assignments/blob/master/Images/GraphX.gif)|Spark GraphX|Introduction to Spark GraphX| 120 mins
+   ||||Graph Operators Overview, Information about a Graph|
+   ||||Transform Graph Items|
+   ||||Modify Graph Structure|
+   |Day 8|![Spark GraphX](https://github.com/prabodhanm/Assignments/blob/master/Images/GraphX.gif)|Spark GraphX|Graph Neighborhood Aggregations| 120 mins
+   ||||Graph Algorithms|
+   ||||Pregel- Graph Parallel Computation|
+   ||||Optimized Graph Representation|
+   ||||Exercises|
 
 
 
