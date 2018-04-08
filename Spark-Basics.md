@@ -48,20 +48,20 @@ Level        : Beginner
    ||||Difference between ReduceByKey and GroupByKey|
    ||||RDD Joins<br /> A) Inner join<br /> B) Left-Outer Join<br /> C) Right-Outer Join|
    ||||Assignments|
-   |Day 4||Understanding Dataframes |Introduction to DataFrames| 120 mins
+   |Day 4|![DataFrames](https://github.com/prabodhanm/Assignments/blob/master/Images/DataFrames.gif)|Understanding Dataframes |Introduction to DataFrames| 120 mins
    ||||Difference between RDD and DataFrame|
    ||||Use of case class and StructType|
    ||||DataFrame Aggregations|
    ||||DataFrame Joins|
    ||||Assignments|
-   |Day 5||Spark SQL |Introduction to Spark Sql| 120 mins
+   |Day 5|![Spark SQL](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20SQL.gif)|Spark SQL |Introduction to Spark Sql| 120 mins
    ||||Architecture|
    ||||Advantages|
    ||||Spark SQL Features|
    ||||Spark SQL joins|
    ||||Using Strongly typed Dataset|
    ||||Assignments|
-   |Day 6||Deployment|How to submit a spark job| 120 mins
+   |Day 6|![Deployment Modes](https://github.com/prabodhanm/Assignments/blob/master/Images/Deployment%20Modes.gif)|Deployment|How to submit a spark job| 120 mins
    ||||Spark Deployment modes|
    ||||Read and write a data on Microsoft azure storage blob|
    ||||Running a spark program on hdinsight spark cluster|
