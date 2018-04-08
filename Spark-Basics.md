@@ -41,7 +41,7 @@ Level        : Beginner
    ||||Difference between Map and flatMap|
    ||||Actions in Spark RDD|
    ||||Assignments|
-   |Day 3||Pair RDDs |Spark Architecture and Components| 120 mins
+   |Day 3|![Pair RDDs](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20Pair%20RDD.gif)|Pair RDDs |Spark Architecture and Components| 120 mins
    ||||Introduction to Pair RDDs|
    ||||Map and filter operations on Pair RDDs|
    ||||Aggregations in Spark<br />  A) ReduceByKey<br />  B) GroupByKey<br />  C) SortByKey|
