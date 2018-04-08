@@ -35,14 +35,14 @@ Level        : Advance
    ||||Using Hive|
    |Day 3|![Spark Integration](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20Mongo.gif)|Spark Integration |Introduction to Spark Integration| 120 mins
    ||||Integration with NOSQL like MongoDB
-   |Day 4||Spark Streaming |Introduction of Spark Streaming| 120 mins
+   |Day 4|![Spark Streaming](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20Streaming.gif)|Spark Streaming |Introduction of Spark Streaming| 120 mins
    ||||Architecture of Spark Streaming|
    ||||Discretized streams RDD|
    ||||Processing Distributed Log Files in Real Time|
    |Day 5|![Spark Streaming](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20Streaming.gif)|Spark Streaming|Applying Transformations and Actions on Streaming Data| 120 mins
    ||||Integration with Kafka|
    ||||Monitoring streaming jobs|
-   |Day 6||Assignments|Discuss Assignments| 120 mins
+   |Day 6|![Assignments](https://github.com/prabodhanm/Assignments/blob/master/Images/Assignments.gif)|Assignments|Discuss Assignments| 120 mins
    ||||Spark Deployment modes|
    ||||Read and write a data on Microsoft azure storage blob|
    ||||Running a spark program on hdinsight spark cluster|
