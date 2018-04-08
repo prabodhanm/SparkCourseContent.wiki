@@ -30,7 +30,7 @@ Level        : Beginner
 
    |Day||Agenda|Topic|Duration
    |---|--|------|-----|--------
-   |Day 1||Spark Fundamentals|Introduction to Spark| 120 mins
+   |Day 1|![](https://github.com/prabodhanm/Assignments/blob/master/Images/Spark%20Basics1.png)|Spark Fundamentals|Introduction to Spark| 120 mins
    ||||Why Spark?|
    ||||Difference between Spark and MapReduce|
    ||||Pre-requisites for Spark and Spark Installation|
