@@ -28,40 +28,40 @@ Level        : Beginner
 
 ## Course Content
 
-   |Day|Agenda|Topic|Duration
-   |---|------|-----|--------
-   |Day 1|Spark Fundamentals|Introduction to Spark| 120 mins
-   |||Why Spark?|
-   |||Difference between Spark and MapReduce|
-   |||Pre-requisites for Spark and Spark Installation|
-   |||Setup Spark with Eclipse|
-   |Day 2|RDD Basics|RDD Basics| 120 mins
-   |||Creating RDDs|
-   |||Map, flatMap and Filter Transformation with RDDs|
-   |||Difference between Map and flatMap|
-   |||Actions in Spark RDD|
-   |||Assignments|
-   |Day 3|Pair RDDs |Spark Architecture and Components| 120 mins
-   |||Introduction to Pair RDDs|
-   |||Map and filter operations on Pair RDDs|
-   |||Aggregations in Spark<br />  A) ReduceByKey<br />  B) GroupByKey<br />  C) SortByKey|
-   |||Difference between ReduceByKey and GroupByKey|
-   |||RDD Joins<br /> A) Inner join<br /> B) Left-Outer Join<br /> C) Right-Outer Join|
-   |||Assignments|
-   |Day 4|Understanding Dataframes |Introduction to DataFrames| 120 mins
-   |||Difference between RDD and DataFrame|
-   |||Use of case class and StructType|
-   |||DataFrame Aggregations|
-   |||DataFrame Joins|
-   |||Assignments|
-   |Day 5|Spark SQL |Introduction to Spark Sql| 120 mins
-   |||Architecture|
-   |||Advantages|
-   |||Spark SQL Features|
-   |||Spark SQL joins|
-   |||Using Strongly typed Dataset|
-   |||Assignments|
-   |Day 6|Deployment|How to submit a spark job| 120 mins
-   |||Spark Deployment modes|
-   |||Read and write a data on Microsoft azure storage blob|
-   |||Running a spark program on hdinsight spark cluster|
+   |Day||Agenda|Topic|Duration
+   |---|--|------|-----|--------
+   |Day 1||Spark Fundamentals|Introduction to Spark| 120 mins
+   ||||Why Spark?|
+   ||||Difference between Spark and MapReduce|
+   ||||Pre-requisites for Spark and Spark Installation|
+   ||||Setup Spark with Eclipse|
+   |Day 2||RDD Basics|RDD Basics| 120 mins
+   ||||Creating RDDs|
+   ||||Map, flatMap and Filter Transformation with RDDs|
+   ||||Difference between Map and flatMap|
+   ||||Actions in Spark RDD|
+   ||||Assignments|
+   |Day 3||Pair RDDs |Spark Architecture and Components| 120 mins
+   ||||Introduction to Pair RDDs|
+   ||||Map and filter operations on Pair RDDs|
+   ||||Aggregations in Spark<br />  A) ReduceByKey<br />  B) GroupByKey<br />  C) SortByKey|
+   ||||Difference between ReduceByKey and GroupByKey|
+   ||||RDD Joins<br /> A) Inner join<br /> B) Left-Outer Join<br /> C) Right-Outer Join|
+   ||||Assignments|
+   |Day 4||Understanding Dataframes |Introduction to DataFrames| 120 mins
+   ||||Difference between RDD and DataFrame|
+   ||||Use of case class and StructType|
+   ||||DataFrame Aggregations|
+   ||||DataFrame Joins|
+   ||||Assignments|
+   |Day 5||Spark SQL |Introduction to Spark Sql| 120 mins
+   ||||Architecture|
+   ||||Advantages|
+   ||||Spark SQL Features|
+   ||||Spark SQL joins|
+   ||||Using Strongly typed Dataset|
+   ||||Assignments|
+   |Day 6||Deployment|How to submit a spark job| 120 mins
+   ||||Spark Deployment modes|
+   ||||Read and write a data on Microsoft azure storage blob|
+   ||||Running a spark program on hdinsight spark cluster|
